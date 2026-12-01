@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "autocrystal",
+  "version": "${version}",
+  "name": "AutoCrystal",
+  "description": "Ставит end crystal на поставленный обсидиан и сразу взрывает его. Включение: /autocrystal",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.autocrystal.AutoCrystalClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
